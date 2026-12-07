@@ -78,3 +78,7 @@ npm run package
 `npm run package` writes `mitti-cues-<version>.tgz`, which Companion imports
 from **Modules → Import module package**. [AGENTS.md](AGENTS.md) has the layout
 and the traps.
+
+<!-- attributions:start -->
+This project is built on other people's work — see [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+<!-- attributions:end -->
