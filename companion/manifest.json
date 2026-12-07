@@ -1,0 +1,28 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "type": "connection",
+  "id": "mitti-cues",
+  "name": "mitti-cues",
+  "shortname": "Mitti Cues",
+  "description": "Reads the playlist from Mitti and builds select, jump and play presets for every cue, with live feedback on which cue is selected, current and playing.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/stoatworks-labs/companion-module-mitti-cues.git",
+  "bugs": "https://github.com/stoatworks-labs/companion-module-mitti-cues/issues",
+  "maintainers": [
+    {
+      "name": "Allan Sargeant",
+      "email": ""
+    }
+  ],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "0.0.0",
+    "entrypoint": "../src/main.js"
+  },
+  "legacyIds": [],
+  "manufacturer": "Imimot",
+  "products": ["Mitti"],
+  "keywords": ["video", "playback", "show-control", "cues"]
+}
