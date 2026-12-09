@@ -22,12 +22,12 @@ them.
 
 ## Download
 
-**[v0.1.0](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases/tag/v0.1.0)**
+**[v0.1.1](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases/tag/v0.1.1)**
 
 This release contains:
 
 - [`companion-module-mitti-cues-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases/latest/download/companion-module-mitti-cues-pkg.tgz) — npm package, 54 KB
-- [`mitti-cues-0.1.0.tgz`](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases/download/v0.1.0/mitti-cues-0.1.0.tgz) — npm package, 54 KB
+- [`mitti-cues-0.1.1.tgz`](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases/download/v0.1.1/mitti-cues-0.1.1.tgz) — npm package, 54 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-mitti-cues/releases](https://github.com/stoatworks-labs/companion-module-mitti-cues/releases).
 
