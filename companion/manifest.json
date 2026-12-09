@@ -5,7 +5,7 @@
   "name": "mitti-cues",
   "shortname": "Mitti Cues",
   "description": "Reads the playlist from Mitti and builds select, jump and play presets for every cue, with live feedback on which cue is selected, current and playing.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "repository": "git+https://github.com/stoatworks-labs/companion-module-mitti-cues.git",
   "bugs": "https://github.com/stoatworks-labs/companion-module-mitti-cues/issues",
